@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS Perú 💜 | 7 Integrantes & IA para ARMY</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0b0614;
+            color: #ffffff;
+            background-image: radial-gradient(circle at 15% 20%, rgba(139, 92, 246, 0.18), transparent 30%),
+                              radial-gradient(circle at 85% 60%, rgba(236, 72, 153, 0.15), transparent 30%);
+        }
+        .borahae-gradient {
+            background: linear-gradient(135deg, #7c3aed 0%, #c026d3 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(167, 139, 250, 0.22);
+        }
+        .member-card {
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .member-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(192, 132, 252, 0.65);
+            box-shadow: 0 12px 28px rgba(124, 58, 237, 0.25);
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 22px rgba(168, 85, 247, 0.65);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="border-b border-purple-900/50 bg-black/50 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl">💜</span>
+                <span class="font-extrabold text-xl tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-400">
+                    BTS Perú
+                </span>
+            </a>
+            <div class="hidden md:flex space-x-6 text-sm text-purple-200">
+                <a href="#integrantes" class="hover:text-white transition">Integrantes</a>
+                <a href="#herramientas-ia" class="hover:text-white transition">Herramientas IA</a>
+                <a href="#comunidad" class="hover:text-white transition">ARMY Perú</a>
+            </div>
+            <span class="text-xs bg-purple-900/60 border border-purple-500/40 px-3 py-1 rounded-full text-purple-200">
+                🇵🇪 Borahae Perú
+            </span>
+        </div>
+    </nav>
+
+    <!-- Hero Principal con Foto Grupal -->
+    <header class="max-w-6xl mx-auto px-4 pt-12 pb-10">
+        <div class="glass-card rounded-3xl p-6 md:p-10 grid lg:grid-cols-2 gap-8 items-center">
+            <div class="text-center lg:text-left">
+                <div class="inline-block px-4 py-1.5 mb-4 rounded-full bg-purple-950/80 border border-purple-400/30 text-xs font-semibold tracking-widest text-purple-300 uppercase">
+                    🇵🇪 Comunidad & Herramientas IA para ARMY
+                </div>
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+                    Bienvenidos a <span class="text-transparent bg-clip-text borahae-gradient">BTS Perú</span>
+                </h1>
+                <p class="text-gray-300 text-sm md:text-base mb-7 leading-relaxed">
+                    Conoce a los siete integrantes de Bangtan Sonyeondan con su tarjeta visual e información, y luego usa nuestras herramientas de Inteligencia Artificial hechas para ARMY.
+                </p>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-3">
+                    <a href="#integrantes" class="borahae-gradient glow-button px-6 py-3 rounded-full text-sm font-semibold transition">
+                        Ver los 7 Integrantes 💜
+                    </a>
+                    <a href="#herramientas-ia" class="glass-card hover:bg-white/10 px-6 py-3 rounded-full text-sm font-semibold text-purple-200 transition">
+                        Ir a Herramientas IA ✨
+                    </a>
+                </div>
+            </div>
+
+            <!-- Foto Grupal desde img/fotoGrupal.jpg -->
+            <div class="relative rounded-2xl overflow-hidden border border-purple-400/30 bg-[#140a26] p-2">
+                <img
+                    src="img/fotoGrupal.jpg"
+                    alt="Foto grupal de BTS Perú"
+                    onerror="this.onerror=null; this.src='img/b.jpg';"
+                    class="w-full h-72 md:h-80 object-cover rounded-xl"
+                >
+                <div class="mt-2 px-2 py-1.5 flex items-center justify-between text-xs text-purple-200">
+                    <span class="font-semibold">7 INTEGRANTES • BTS PERÚ 💜🇵🇪</span>
+                    <span class="text-pink-300">Borahae</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1: PRESENTACIÓN DE CADA INTEGRANTE -->
+    <section id="integrantes" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-pink-400 font-bold">Bangtan Sonyeondan</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold mt-1">Conoce a los 7 Integrantes</h2>
+                <p class="text-gray-400 text-sm mt-1">Haz clic en cualquier integrante para destacar su ficha y ver su mensaje de IA para ARMY.</p>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+                <button onclick="filterMembers('all')" id="filter-all" class="filter-btn borahae-gradient px-4 py-2 rounded-full text-xs font-semibold">
+                    Todos (7)
+                </button>
+                <button onclick="filterMembers('rap')" id="filter-rap" class="filter-btn glass-card px-4 py-2 rounded-full text-xs font-semibold text-purple-200 hover:bg-white/10">
+                    Rap Line
+                </button>
+                <button onclick="filterMembers('vocal')" id="filter-vocal" class="filter-btn glass-card px-4 py-2 rounded-full text-xs font-semibold text-purple-200 hover:bg-white/10">
+                    Vocal Line
+                </button>
+            </div>
+        </div>
+
+        <!-- Tarjeta Destacada del Integrante Seleccionado -->
+        <div id="memberSpotlight" class="glass-card rounded-3xl p-6 md:p-8 mb-8 border border-purple-400/40 bg-purple-950/30">
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <div id="spotlightAvatar" class="w-28 h-28 shrink-0 rounded-2xl overflow-hidden border border-purple-400/40 bg-purple-950/60 flex items-center justify-center">
+                    <img src="img/rm.jpg" alt="RM" onerror="this.onerror=null; this.src='img/b.jpg';" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <span id="spotlightBadge" class="text-xs uppercase tracking-wider bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full border border-purple-400/30">
+                        Nota IA • Líder • Rap Line
+                    </span>
+                    <h3 id="spotlightName" class="text-2xl font-extrabold mt-2">RM (김남준) 🐨</h3>
+                    <p id="spotlightDesc" class="text-gray-300 text-sm mt-1">
+                        Líder, rapero y compositor. Conocido por su profunda sensibilidad, amor por la literatura y el arte, y por ser el puente de palabras de BTS.
+                    </p>
+                </div>
+            </div>
+            <div id="spotlightAiNote" class="mt-5 pt-4 border-t border-purple-500/20 text-sm text-pink-200 italic">
+                💜 Nota IA para ARMY Perú: "Tu historia merece ser contada a tu propio ritmo; sigue leyendo, sintiendo y creciendo con orgullo."
+            </div>
+        </div>
+
+        <!-- Grid de los 7 Integrantes -->
+        <div id="membersGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Generado dinámicamente por JS -->
+        </div>
+    </section>
+
+    <hr class="border-purple-900/40 max-w-6xl w-full mx-auto my-4">
+
+    <!-- SECCIÓN 2: HERRAMIENTAS DE IA PARA ARMY -->
+    <section id="herramientas-ia" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs uppercase tracking-widest text-purple-400 font-bold">Zona Interactiva</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold mt-1">Herramientas de IA para ARMY</h2>
+            <p class="text-gray-400 text-sm mt-2">
+                Recibe una canción según tu estado de ánimo o prepara un mensaje en coreano para Weverse.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Herramienta 1: Oráculo Musical IA -->
+            <div class="glass-card rounded-3xl p-8 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🎧</span>
+                        <span class="text-xs bg-pink-500/20 text-pink-300 px-3 py-1 rounded-full border border-pink-500/30">IA Musical</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Oráculo ARMY: Tu canción de hoy</h3>
+                    <p class="text-gray-400 text-sm mb-5">
+                        Escribe cómo te sientes hoy y la IA te recomendará una canción de BTS con su mensaje especial.
+                    </p>
+
+                    <textarea id="moodInput" rows="3" placeholder="Ej: Hoy tuve un día largo en Lima, necesito ánimos..."
+                        class="w-full bg-black/50 border border-purple-500/30 rounded-xl p-4 text-white placeholder-gray-500 focus:outline-none focus:border-purple-400 mb-4"></textarea>
+
+                    <button onclick="recommendSong()"
+                        class="w-full borahae-gradient glow-button py-3 rounded-xl font-semibold transition">
+                        ✨ Recomendar canción con IA
+                    </button>
+                </div>
+
+                <div id="songResult" class="hidden mt-6 p-5 rounded-2xl bg-purple-950/60 border border-purple-400/30">
+                    <div class="text-xs text-purple-300 uppercase tracking-wider mb-1">Canción sugerida:</div>
+                    <h4 id="songTitle" class="text-xl font-bold text-white mb-2"></h4>
+                    <p id="songReason" class="text-sm text-gray-200 leading-relaxed mb-3"></p>
+                    <div id="songQuote" class="italic text-xs text-pink-300 border-l-2 border-pink-400 pl-3"></div>
+                </div>
+            </div>
+
+            <!-- Herramienta 2: Generador Weverse IA -->
+            <div class="glass-card rounded-3xl p-8 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">💌</span>
+                        <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full border border-purple-500/30">IA Weverse</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Mensajes para Weverse (ES ➔ KR)</h3>
+                    <p class="text-gray-400 text-sm mb-5">
+                        Selecciona a tu integrante favorito y genera un mensaje respetuoso y cariñoso desde Perú.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-3">
+                        <select id="biasSelect" class="bg-black/50 border border-purple-500/30 rounded-xl p-3 text-sm text-white focus:outline-none">
+                            <option value="Todos (BTS)">Para: Todo BTS 💜</option>
+                            <option value="RM">Para: RM 🐨</option>
+                            <option value="Jin">Para: Jin 🐹</option>
+                            <option value="SUGA">Para: SUGA 🐱</option>
+                            <option value="j-hope">Para: j-hope 🐿️</option>
+                            <option value="Jimin">Para: Jimin 🐥</option>
+                            <option value="V">Para: V 🐻</option>
+                            <option value="Jungkook">Para: Jungkook 🐰</option>
+                        </select>
+                        <select id="toneSelect" class="bg-black/50 border border-purple-500/30 rounded-xl p-3 text-sm text-white focus:outline-none">
+                            <option value="calido">Tono: Cariñoso</option>
+                            <option value="peru">Tono: Orgullo Perú 🇵🇪</option>
+                            <option value="apoyo">Tono: Apoyo constante</option>
+                        </select>
+                    </div>
+
+                    <textarea id="weverseInput" rows="2" placeholder="Ej: ¡Hola! Les escribo desde Perú, gracias por tanto..."
+                        class="w-full bg-black/50 border border-purple-500/30 rounded-xl p-4 text-white placeholder-gray-500 focus:outline-none focus:border-purple-400 mb-4"></textarea>
+
+                    <button onclick="generateWeverse()"
+                        class="w-full bg-white text-purple-950 hover:bg-purple-100 py-3 rounded-xl font-bold transition">
+                        🇰🇷 Generar mensaje en Coreano
+                    </button>
+                </div>
+
+                <div id="weverseResult" class="hidden mt-6 p-5 rounded-2xl bg-black/60 border border-purple-400/30">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-xs text-purple-300">Texto listo para Weverse:</span>
+                        <button onclick="copyWeverse()" class="text-xs bg-purple-700 hover:bg-purple-600 px-2.5 py-1 rounded text-white">Copiar 📋</button>
+                    </div>
+                    <p id="koreanOutput" class="text-lg font-medium text-white mb-2 leading-relaxed"></p>
+                    <p id="romanOutput" class="text-xs text-gray-400"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comunidad BTS Perú -->
+    <section id="comunidad" class="max-w-6xl mx-auto px-4 py-10">
+        <div class="glass-card rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <h3 class="text-2xl font-bold">BTS Perú • Borahae Siempre 💜🇵🇪</h3>
+                <p class="text-gray-300 text-sm mt-1 max-w-2xl">
+                    Un espacio para celebrar la música, la historia y el vínculo de ARMY en todo el Perú.
+                </p>
+            </div>
+            <span class="text-sm font-semibold px-5 py-2.5 rounded-full bg-purple-900/70 border border-purple-400/40 text-purple-200">
+                아포방포 • Apobangpo
+            </span>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-purple-900/40 py-8 text-center text-sm text-gray-400 mt-auto">
+        <p>BTS Perú 💜 | Hecho con cariño para ARMY</p>
+    </footer>
+
+    <script>
+        const members = [
+            {
+                id: "rm",
+                img: "img/rm.jpg",
+                name: "RM (김남준)",
+                short: "RM",
+                emoji: "🐨",
+                role: "Líder • Rap Line",
+                line: "rap",
+                summary: "Líder, rapero y compositor. Conocido por su profunda sensibilidad, amor por la literatura y el arte, y por ser el puente de palabras de BTS.",
+                aiNote: "💜 Nota IA para ARMY Perú: 'Tu historia merece ser contada a tu propio ritmo; sigue leyendo, sintiendo y creciendo con orgullo.'"
+            },
+            {
+                id: "jin",
+                img: "img/jin.jpg",
+                name: "Jin (김석진)",
+                short: "JIN",
+                emoji: "🐹",
+                role: "Vocalista • Visual",
+                line: "vocal",
+                summary: "Conocido por su voz clara y emotiva en baladas, su carisma genuino y por recordar siempre a ARMY la importancia de cuidar el ánimo y el corazón.",
+                aiNote: "💜 Nota IA para ARMY Perú: 'Una sonrisa sincera y un buen descanso también son parte de avanzar. ¡Ánimo, ARMY!'"
+            },
+            {
+                id: "suga",
+                img: "img/suga.jpg",
+                name: "SUGA (민윤기)",
+                short: "SUGA",
+                emoji: "🐱",
+                role: "Rapero • Productor • Rap Line",
+                line: "rap",
+                summary: "Rapero y productor de gran autenticidad. Transforma emociones reales, superación y sueños en letras directas y llenas de fuerza.",
+                aiNote: "💜 Nota IA para ARMY Perú: 'No tienes que tener todo resuelto hoy; cada pequeño paso cuenta en tu propio camino.'"
+            },
+            {
+                id: "jhope",
+                img: "img/j-hope.jpg",
+                name: "j-hope (정호석)",
+                short: "HOPE",
+                emoji: "🐿️",
+                role: "Bailarín Principal • Rapero • Rap Line",
+                line: "rap",
+                summary: "Energía luminosa, precisión en el baile y gran versatilidad musical. Su presencia contagia alegría, esperanza y pasión en cada escenario.",
+                aiNote: "💜 Nota IA para ARMY Perú: '¡Que nunca falte esa chispa que ilumina tus días! Sigue brillando con tu propia luz.'"
+            },
+            {
+                id: "jimin",
+                img: "img/jimin.jpg",
+                name: "Jimin (박지민)",
+                short: "JIMIN",
+                emoji: "🐥",
+                role: "Vocalista • Bailarín • Vocal Line",
+                line: "vocal",
+                summary: "Destaca por su expresividad en la danza, su timbre vocal único y su cercanía cálida y atenta con ARMY alrededor del mundo.",
+                aiNote: "💜 Nota IA para ARMY Perú: 'Eres más valioso/a de lo que imaginas; nunca dudes del cariño que construyes cada día.'"
+            },
+            {
+                id: "v",
+                img: "img/v.jpg",
+                name: "V (김태형)",
+                short: "V",
+                emoji: "🐻",
+                role: "Vocalista • Vocal Line",
+                line: "vocal",
+                summary: "Voz grave y aterciopelada con una mirada artística única sobre el jazz, la fotografía y las emociones cotidianas.",
+                aiNote: "💜 Nota IA para ARMY Perú: 'Tómate un respiro, mira lo bonito de los pequeños detalles y sigue soñando en grande.'"
+            },
+            {
+                id: "jungkook",
+                img: "img/jungkook.jpg",
+                name: "Jungkook (전정국)",
+                short: "JK",
+                emoji: "🐰",
+                role: "Vocalista Principal • Maknae • Vocal Line",
+                line: "vocal",
+                summary: "Voz versátil, entrega total en el escenario y espíritu curioso que lo lleva a superarse constantemente en la música y el rendimiento.",
+                aiNote: "💜 Nota IA para ARMY Perú: 'Con disciplina, pasión y amor por lo que haces, siempre puedes llegar más lejos.'"
+            }
+        ];
+
+        function createMemberArtwork(member, heightClass = "h-40") {
+            return `
+                <div class="relative w-full ${heightClass} rounded-xl overflow-hidden border border-purple-400/25 mb-4 bg-purple-950/50">
+                    <img
+                        src="${member.img}"
+                        alt="${member.name}"
+                        onerror="this.onerror=null; this.src='img/b.jpg';"
+                        class="w-full h-full object-cover"
+                    >
+                </div>
+            `;
+        }
+
+        function renderMembers(filter = "all") {
+            const grid = document.getElementById("membersGrid");
+            grid.innerHTML = "";
+
+            const filtered = filter === "all" ? members : members.filter(m => m.line === filter);
+
+            filtered.forEach(member => {
+                const card = document.createElement("div");
+                card.className = "member-card glass-card rounded-2xl p-5 cursor-pointer flex flex-col justify-between";
+                card.onclick = () => selectMember(member);
+                card.innerHTML = `
+                    <div>
+                        ${createMemberArtwork(member, "h-44")}
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <h3 class="text-lg font-bold text-white">${member.name}</h3>
+                            <span class="text-lg">${member.emoji}</span>
+                        </div>
+                        <p class="text-xs text-pink-300 font-medium mb-2.5">${member.role}</p>
+                        <p class="text-xs text-gray-300 leading-relaxed">${member.summary}</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-white/10 text-xs text-purple-300 font-semibold">
+                        Ver en tarjeta destacada →
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function selectMember(member) {
+            const avatarBox = document.getElementById("spotlightAvatar");
+            avatarBox.innerHTML = `
+                <img
+                    src="${member.img}"
+                    alt="${member.name}"
+                    onerror="this.onerror=null; this.src='img/b.jpg';"
+                    class="w-full h-full object-cover"
+                >
+            `;
+            document.getElementById("spotlightBadge").innerText = `Nota IA • ${member.role}`;
+            document.getElementById("spotlightName").innerText = `${member.name} ${member.emoji}`;
+            document.getElementById("spotlightDesc").innerText = member.summary;
+            document.getElementById("spotlightAiNote").innerText = member.aiNote;
+            document.getElementById("memberSpotlight").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        function filterMembers(type) {
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.className = "filter-btn glass-card px-4 py-2 rounded-full text-xs font-semibold text-purple-200 hover:bg-white/10";
+            });
+            const activeBtn = document.getElementById(`filter-${type}`);
+            activeBtn.className = "filter-btn borahae-gradient px-4 py-2 rounded-full text-xs font-semibold text-white";
+            renderMembers(type);
+        }
+
+        // Oráculo Musical IA
+        const songDatabase = [
+            {
+                keywords: ["triste", "llorar", "mal", "estres", "estresada", "cansada", "cansado", "examen", "trabajo", "solo", "sola"],
+                title: "00:00 (Zero O'Clock) — BTS",
+                reason: "Cuando el día pesa más de lo normal, esta canción te recuerda que a medianoche llega un nuevo comienzo para respirar y reiniciar.",
+                quote: "«Y tú vas a ser feliz...»"
+            },
+            {
+                keywords: ["feliz", "alegre", "bailar", "fiesta", "energia", "emocionada", "emocionado", "contenta", "contento"],
+                title: "Permission to Dance — BTS",
+                reason: "Ideal para acompañar tu buen ánimo, moverte y disfrutar el momento con energía positiva.",
+                quote: "«No necesitamos permiso para bailar.»"
+            },
+            {
+                keywords: ["extraño", "nostalgia", "volver", "esperar", "reencuentro", "amor", "recuerdo"],
+                title: "Spring Day (봄날) — BTS",
+                reason: "Un clásico infaltable para los momentos de nostalgia y esperanza en que todo florece a su tiempo.",
+                quote: "«Hasta que vuelvan los días de primavera...»"
+            },
+            {
+                keywords: ["motivacion", "fuerza", "lograr", "meta", "sueño", "futuro", "ánimo", "animo"],
+                title: "Magic Shop — BTS",
+                reason: "Un recordatorio cálido de tu propio valor y de las puertas que puedes abrir dentro de ti.",
+                quote: "«Tú me diste lo mejor de mí, así que te darás lo mejor de ti.»"
+            }
+        ];
+
+        function recommendSong() {
+            const input = document.getElementById("moodInput").value.toLowerCase();
+            const resultBox = document.getElementById("songResult");
+
+            if (!input.trim()) {
+                alert("Escribe cómo te sientes hoy para que la IA elija una canción 💜");
+                return;
+            }
+
+            let selected = songDatabase[3];
+            for (let item of songDatabase) {
+                if (item.keywords.some(word => input.includes(word))) {
+                    selected = item;
+                    break;
+                }
+            }
+
+            document.getElementById("songTitle").innerText = selected.title;
+            document.getElementById("songReason").innerText = selected.reason;
+            document.getElementById("songQuote").innerText = selected.quote;
+            resultBox.classList.remove("hidden");
+        }
+
+        // Generador Weverse IA
+        const biasKorean = {
+            "Todos (BTS)": "방탄소년단 여러분",
+            "RM": "남준 오빠 / RM",
+            "Jin": "석진 오빠 / 진",
+            "SUGA": "윤기 오빠 / 슈가",
+            "j-hope": "호석 오빠 / 제이홉",
+            "Jimin": "지민 오빠 / 지민",
+            "V": "태형 오빠 / 뷔",
+            "Jungkook": "정국 오빠 / 정국"
+        };
+
+        function generateWeverse() {
+            const bias = document.getElementById("biasSelect").value;
+            const tone = document.getElementById("toneSelect").value;
+            const customText = document.getElementById("weverseInput").value.trim();
+            const targetKr = biasKorean[bias] || "방탄소년단 여러분";
+
+            let bodyKr = "항상 건강하고 행복하세요. 아미가 언제나 응원할게요! 💜";
+            let roman = "Hangsang geonganghago haengbokhaseyo. Ami-ga eonjena eungwonhalgeyo!";
+
+            if (tone === "peru") {
+                bodyKr = "페루에서 진심으로 사랑하고 응원합니다! 언제나 건강하시고 보라해요 💜🇵🇪";
+                roman = "Peru-eseo jinsimeuro saranghago eungwonhamnida! Eonjena geonganghasigo borahaeyo!";
+            } else if (tone === "apoyo") {
+                bodyKr = "어떤 순간에도 여러분 편에서 끝까지 함께할게요. 오늘도 힘내세요! 💜";
+                roman = "Eotteon sunganedo yeoreobun pyeoneseo kkeutkkaji hamkkehalgeyo. Oneuldo himnaeseyo!";
+            }
+
+            const extraNote = customText ? `\n(${customText})` : "";
+
+            document.getElementById("koreanOutput").innerText = `${targetKr}, 안녕하세요! ${bodyKr}${extraNote}`;
+            document.getElementById("romanOutput").innerText = `Romanización: ${roman}`;
+            document.getElementById("weverseResult").classList.remove("hidden");
+        }
+
+        function copyWeverse() {
+            const text = document.getElementById("koreanOutput").innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Mensaje copiado para Weverse 💜");
+            });
+        }
+
+        // Render inicial
+        renderMembers("all");
+    </script>
+</body>
+</html>
